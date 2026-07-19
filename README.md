@@ -1,16 +1,9 @@
----
-title: PE Deal Scanner
-emoji: 🔍
-colorFrom: purple
-colorTo: blue
-sdk: docker
-app_port: 8501
-pinned: false
----
-
 # PE Deal Scanner
 
 AI-powered private equity deal assessment tool. Generate investment memos, comparable transactions, and fund fit analysis for any company across 6 sectors.
+
+# Live Demo
+https://app-equity-dealscanner-ppnegh3tystrxnfuzhtn3t.streamlit.app/
 
 ## Features
 - 📋 Full Investment Memo (thesis, financials, risks, exit options, verdict)
