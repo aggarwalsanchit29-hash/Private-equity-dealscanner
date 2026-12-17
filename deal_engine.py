@@ -49,13 +49,14 @@ Frame estimates as informed analysis — never say you lack information."""
 
     try:
         response = client.chat.completions.create(
-            model="llama-3.1-8b-instant",
+            model="openai/gpt-oss-20b",
             messages=[
                 {"role": "system", "content": system},
                 {"role": "user", "content": prompt},
             ],
             temperature=0.35,
-            max_tokens=max_tokens,
+            max_tokens=max_tokens + 3000,
+            extra_body={"reasoning_effort": "low"},
         )
         return response.choices[0].message.content
     except Exception as e:
